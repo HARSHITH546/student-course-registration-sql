@@ -1,10 +1,10 @@
-# 🎓 Student Course Registration System – SQL Project
+ Student Course Registration System – SQL Project
 
 A complete SQL-based project demonstrating database design, CRUD operations, stored procedures, and analytical queries. Built using MySQL.
 
 ---
 
-## 📌 Features
+## Features
 - Student registration and course enrollment  
 - Payments tracking  
 - Stored procedure for automated registration  
@@ -13,7 +13,7 @@ A complete SQL-based project demonstrating database design, CRUD operations, sto
 
 ---
 
-## 📂 Project Files
+##  Project Files
 
 | File | Description |
 |------|-------------|
@@ -23,7 +23,7 @@ A complete SQL-based project demonstrating database design, CRUD operations, sto
 
 ---
 
-## 🛠 Technologies Used
+## Technologies Used
 - MySQL  
 - SQL Joins  
 - Stored Procedures  
@@ -32,7 +32,7 @@ A complete SQL-based project demonstrating database design, CRUD operations, sto
 
 ---
 
-## 🚀 How to Run
+## How to Run
 1. Create a MySQL database.  
 2. Run `schema.sql` to create the tables.  
 3. Run `data.sql` to insert sample data.  
@@ -40,6 +40,3 @@ A complete SQL-based project demonstrating database design, CRUD operations, sto
 
 ---
 
-## 📧 Author
-Your Name  
-Feel free to use, modify, or expand this project.
